@@ -6,11 +6,11 @@
 
 by **Curtyyy Official On TikTok**
 
-![version](https://img.shields.io/badge/version-v5.2-ff1744)
+![version](https://img.shields.io/badge/version-v7.0-ff1744)
 ![root](https://img.shields.io/badge/root-KernelSU%20%7C%20SukiSU%20%7C%20KSU%20Next%20%7C%20APatch%20%7C%20Magisk-informational)
 ![nonroot](https://img.shields.io/badge/non--root-AxManager%20%2B%20ShizukuNext-success)
 
-📥 [Download](HERE) · 💬 [Channel Updates](HERE) · 💬 [Channel Discussion](HERE)
+📥 [Download](https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main) · 💬 [Channel Updates](https://t.me/curtyyytweaks) · 💬 [Channel Discussion](https://t.me/+afRrNrNNfjU0NTU1)
 
 </div>
 
@@ -58,6 +58,22 @@ The module adapts to how it was installed:
 - **Memory & Storage** *(root)*: zRAM size and algorithm, swappiness, VFS cache pressure, storage read-ahead, TCP congestion control
 - **Compatibility Check**: shows what your device supports and locks the tweaks it can't run
 - Every kernel value is saved first and restored by **Reset**
+
+### 🎮 Game Control Panel *(v7.0)*
+Games tab → tap a game → **Open Control Panel**. Pages: Game Mode (Eco / Balance / Rise), Charging, GPU, Display, Root Tools, Network and Restore defaults. Premium unlocks Thermal, Tune and Functions.
+Games tab → **Global Gaming Settings**: Network settings, Screen Settings (FPS reader mode), Anti disturbance.
+Nothing applies until you save, and every change is restored when the game closes.
+
+### 🔀 Root / Non-Root tabs
+The Performance page is split in two: **Non-Root Tweaks** (works everywhere) and **Root Tweaks** (root managers only, includes Device Spoofing). Non-root users only see the first tab.
+
+### 💎 Premium *(passkey in the WebUI)*
+Enter `FREE` for all free features (Premium is hidden completely), or a device-bound premium key: 1 day, 3 days, 5 days, 1 week, 15 days, 20 days, 25 days, 1 month, lifetime or custom. Keys expire to the exact minute and the WebUI logs out by itself.
+- **Automation Rules**: switch profile, Do Not Disturb or Private DNS by time, charging, battery level or Wi-Fi
+- **Smart Auto-Tuner**: per-game, cools the phone in steps before it throttles and learns how fast each game heats up
+- **Cloud Sync**: back up and restore everything through your own private GitHub Gist
+- Floating overlay app, premium themes and accent color, premium game presets
+- Control Panel: custom CPU/GPU numbers, Thermal Advance, Tune, Experimental renderer, Enhanced color, recording
 
 ### 🎭 Device Spoofing *(root)*
 Powered by the Astral Hub Spoof Engine, with built-in device profiles and a custom device form.
@@ -145,11 +161,179 @@ Send `/data/adb/curtyyy_tweaks/curtyyy.log` and the output of `getprop sys.boot.
 
 ## 📝 Changelog
 
+- **v7.0**: Game Control Panel, Global Gaming Settings, free / premium split, exact-minute keys with auto-logout, 1 / 3 / 5 day and custom keys
+
+- **v6.0**: Premium access gate, Automation Rules, Smart Auto-Tuner, Cloud Sync, floating overlay app, separate Root / Non-Root tabs, premium themes and presets
 - **v5.2**: Game-only resolution downscaling, better Game Mode detection, clearer logs
 - **v5.1**: Render Engine safety, bootloop guard counters reset on flash
 - **v5.0**: Smoother WebUI, new controls, Private DNS / Data Saver / Screen Timeout, zRAM and kernel tweaks, Compatibility Check, Conflict Detection, Notification Meter (beta), safer spoofing
 - **v4.0**: Tools tab, themes and banners, presets, backup/restore, Spoof Engine integration
 - **v3.0**: Device Info tab, new liquid-glass design
+
+---
+
+## 📦 GitHub Releases
+
+Copy the text of the version you are publishing.
+
+<details><summary><b>v7.0</b>: Game Control Panel</summary>
+
+```
+## 🌌 Astral Hub Core v7.0: Game Control Panel
+
+### 🎮 New: Game Control Panel
+Games → tap a game → Open Control Panel.
+• Game Mode: Eco / Balance / Rise with live CPU and GPU gauges
+• Charging: battery status, charger bypass, release at a chosen battery %
+• GPU: presets, resolution scale, FPS target, GPU frequency floor
+• Display: refresh rate, renderer, Preload and AOT compile, Restart game
+• Root Tools: clean memory, game priority, storage read-ahead, lower swap pressure
+• Network: keep mobile data ready, Wi-Fi low-latency lock
+• Restore defaults on every page, plus a one-tap recommended values button
+
+### 🌐 New: Global Gaming Settings
+• Network settings, Lock brightness, Screen energy saving (60 Hz for Auto)
+• FPS reader mode: Android / GPU / Universal Beta / Auto - Recommended
+• Anti disturbance: Do not disturb, block heads-up, notification and overlay access, three-finger gesture
+
+### 💎 Premium
+• Custom CPU and GPU numbers, Thermal Advance, Tune, Experimental renderer, Enhanced color, recording
+• Automation Rules, Smart Auto-Tuner, Cloud Sync, overlay app, premium themes
+• Keys: 1 / 3 / 5 days, 1 week, 15 / 20 / 25 days, 1 month, lifetime or custom to the minute
+• Premium is hidden completely for FREE users; keys expire to the exact minute with a live countdown
+
+### 📌 Notes
+• Supports KernelSU, SukiSU, KernelSU Next, APatch, Magisk, and AxManager + ShizukuNext
+• Root-only items are marked and show "Not supported on this device" when a node is missing
+• Audio profiles need the phone's own audio-effect libraries and are not available
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v6.0</b>: Premium Edition</summary>
+
+```
+## 🌌 Astral Hub Core v6.0: Premium Edition
+
+### 💎 New: Premium (passkey in the WebUI)
+Enter FREE for all free features, or a device-bound premium key.
+• ⏱ Automation Rules • 🧠 Smart Auto-Tuner • ☁️ Cloud Sync (your own private Gist)
+• 📊 Floating overlay app • 🎨 Premium themes, accent color and game presets
+
+### 🔀 Changed
+• Performance is split into Non-Root Tweaks and Root Tweaks tabs
+• Backups now include automation rules
+
+### ✅ Still free
+Everything from v5.2.
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v5.2</b>: Game-only downscale (minor)</summary>
+
+```
+## 🌌 Astral Hub Core v5.2
+
+• Per-game "Game only" resolution downscaling through Android Game Mode: lowers the game's resolution without resizing the screen
+• Screen-resize downscaling is kept for Android 12 and below
+• Better Game Mode detection and clearer logs
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v5.1</b>: Force-restart fix (minor)</summary>
+
+```
+## 🌌 Astral Hub Core v5.1
+
+• Fixed the device force-restarting after flashing the module
+• Render Engine no longer applies a live change; leftover values are cleared on flash
+• Bootloop guard counters reset on flash
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v5.0</b>: Major update</summary>
+
+```
+## 🌌 Astral Hub Core v5.0: Major Update
+
+• Smoother WebUI with advanced dropdowns, sliders and choosers
+• Private DNS, Data Saver, Screen Timeout, zRAM and kernel tweaks, Compatibility Check
+• Conflict Detection: flashing stops with the exact module name and reason on a major conflict
+• Notification Meter (beta), safer device spoofing, bootloop protection
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v4.0</b>: Tools and themes</summary>
+
+```
+## 🌌 Astral Hub Core v4.0
+
+• Tools tab, themes and banners, presets
+• Backup and restore
+• Spoof Engine integration
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v3.0</b>: New design</summary>
+
+```
+## 🌌 Astral Hub Core v3.0
+
+• Device Info tab
+• New crimson liquid-glass design
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
+
+<details><summary><b>v2.0 / v1.1 / v1.0</b></summary>
+
+```
+## 🌌 Astral Hub Core v1.1
+
+• Non-root performance tweaks and new root tweaks
+• Per-game profiles from the WebUI
+
+(Add the v1.0 and v2.0 notes here.)
+
+🤖 GitHub : https://github.com/OfficialCurtyyy/Astral-Hub-Core
+📥 Download : https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main
+💬 Channel Updates : https://t.me/curtyyytweaks
+💬 Channel Discussion : https://t.me/+afRrNrNNfjU0NTU1
+```
+</details>
 
 ---
 
@@ -166,6 +350,6 @@ Kernel and system tweaks can behave differently on different devices and ROMs. U
 
 <div align="center">
 
-🤖 [GitHub](https://github.com/OfficialCurtyyy/Astral-Hub-Core/releases/tag/v5.2) · 📥 [Download](https://github.com/OfficialCurtyyy/Astral-Hub-Core/releases/download/v5.2/V5.2_Astral_Hub_Core_CurtyyyOfficialOnTikTok.zip) · 💬 [Channel Updates](https://t.me/curtyyytweaks) · 💬 [Channel Discussion](https://t.me/+afRrNrNNfjU0NTU1)
+🤖 [GitHub](https://github.com/OfficialCurtyyy/Astral-Hub-Core) · 📥 [Download](https://github.com/OfficialCurtyyy/Astral-Hub-Core/tree/main) · 💬 [Channel Updates](https://t.me/curtyyytweaks) · 💬 [Channel Discussion](https://t.me/+afRrNrNNfjU0NTU1)
 
 </div>
