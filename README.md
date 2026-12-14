@@ -68,6 +68,7 @@ Nothing applies until you save, and every change is restored when the game close
 The Performance page is split in two: **Non-Root Tweaks** (works everywhere) and **Root Tweaks** (root managers only, includes Device Spoofing). Non-root users only see the first tab.
 
 ### 💎 Premium *(passkey in the WebUI)*
+**Protected:** every key works on one phone only and is checked by the Astral server. The premium code is encrypted and only unlocks for a valid key on that phone. The first activation needs internet, then it works offline for up to 7 days between checks.
 Enter `FREE` for all free features (Premium is hidden completely), or a device-bound premium key: 1 day, 3 days, 5 days, 1 week, 15 days, 20 days, 25 days, 1 month, lifetime or custom. Keys expire to the exact minute and the WebUI logs out by itself.
 - **Automation Rules**: switch profile, Do Not Disturb or Private DNS by time, charging, battery level or Wi-Fi
 - **Smart Auto-Tuner**: per-game, cools the phone in steps before it throttles and learns how fast each game heats up
@@ -159,8 +160,45 @@ Send `/data/adb/curtyyy_tweaks/curtyyy.log` and the output of `getprop sys.boot.
 
 ---
 
+## 📱 Astral Hub app (no module needed)
+
+The same Astral Hub Core as an APK: the same tweaks, theme and fonts, plus the live FPS overlay in one app.
+
+- Works with **Root** (KernelSU, SukiSU, APatch, Magisk) or **Shizuku / ShizukuNext** (no root).
+- Open the app, allow root or Shizuku in the Setup screen, and the WebUI opens.
+- Free and Premium keys work exactly as in the module.
+- With Shizuku, start Shizuku first after every reboot, then open Astral Hub.
+
+## 💎 PRICING
+
+| Plan | Price |
+|---|---|
+| ♾️ LIFETIME | ₱100 |
+| 30 DAYS | ₱70 |
+| 25 DAYS | ₱60 |
+| 20 DAYS | ₱50 |
+| 15 DAYS | ₱40 |
+| 7 DAYS | ₱30 |
+| 5 DAYS | ₱20 |
+| 3 DAYS | ₱15 |
+| 1 DAY | ₱10 |
+
+Keys are tied to one device. The free version keeps all v5.2 features. Message me on the channel to buy a key.
+
+## 💖 SUPPORT ME
+
+If Astral Hub Core helps your phone, follow and share it. It keeps the updates coming.
+
+- 🤖 GitHub: https://github.com/OfficialCurtyyy/Astral-Hub-Core
+- 🔗 Linktree: https://linktr.ee/CurtyyyOfficial
+- 💬 Channel Updates: https://t.me/curtyyytweaks
+- 💬 Channel Discussion: https://t.me/+afRrNrNNfjU0NTU1
+
+The same links are inside the WebUI (Performance, Device Info and Tools tabs → SUPPORT ME).
+
 ## 📝 Changelog
 
+- **v7.0 (latest patch)**: one-key-one-device online activation, encrypted premium code, key blocking, real-time FPS meter fix with auto start/stop, new Astral look and fonts, SUPPORT ME links
 - **v7.0**: Game Control Panel, Global Gaming Settings, free / premium split, exact-minute keys with auto-logout, 1 / 3 / 5 day and custom keys
 
 - **v6.0**: Premium access gate, Automation Rules, Smart Auto-Tuner, Cloud Sync, floating overlay app, separate Root / Non-Root tabs, premium themes and presets
@@ -196,6 +234,20 @@ Games → tap a game → Open Control Panel.
 • FPS reader mode: Android / GPU / Universal Beta / Auto - Recommended
 • Anti disturbance: Do not disturb, block heads-up, notification and overlay access, three-finger gesture
 
+### 🔐 Security update
+• Every premium key now works on one phone only (device-bound, checked by the Astral server)
+• Premium code is encrypted inside the module and only unlocks for a valid key on that phone
+• First activation needs internet; after that it works offline for up to 7 days between checks
+• Blocked keys lock themselves and lose their premium files
+• Older premium users: go online once after updating to re-activate
+
+### 📊 Live FPS meter (improved)
+- Real-time FPS now reads the game's own frame timing, with automatic fallbacks, so it no longer sticks on N/A on most phones.
+- Starts by itself when a game opens and stops when it closes. Per game: Auto / Always on / Off. Global switch to turn the automatic meter off.
+
+### 🎨 Astral look
+- New embedded fonts, starfield background and glow accents. Works offline.
+
 ### 💎 Premium
 • Custom CPU and GPU numbers, Thermal Advance, Tune, Experimental renderer, Enhanced color, recording
 • Automation Rules, Smart Auto-Tuner, Cloud Sync, overlay app, premium themes
@@ -227,6 +279,16 @@ Enter FREE for all free features, or a device-bound premium key.
 ### 🔀 Changed
 • Performance is split into Non-Root Tweaks and Root Tweaks tabs
 • Backups now include automation rules
+
+### 🔐 Security update
+• One key works on one phone only, checked by the Astral server
+• Premium code is encrypted and only unlocks for a valid key on that phone
+• First activation needs internet; offline use for up to 7 days between checks
+• Older premium users: go online once after updating
+
+### 📊 Live FPS meter and 🎨 Astral look
+• Real-time FPS no longer sticks on N/A, starts when a game opens and stops when it closes (per game: Auto / Always on / Off)
+• New embedded fonts, starfield background and glow accents, plus SUPPORT ME links
 
 ### ✅ Still free
 Everything from v5.2.
