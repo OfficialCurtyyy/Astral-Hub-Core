@@ -20,12 +20,9 @@ by **Curtyyy Official On TikTok**
 
 Astral Hub Core gives you one WebUI to control background apps, performance tweaks, per-game profiles, device information and device spoofing. **Everything is OFF after install.** Nothing changes until you turn it on in the WebUI and tap **Apply**.
 
-The module adapts to how it was installed:
+**Root flash (KernelSU, SukiSU, KernelSU Next, APatch, Magisk):** Astral Hub Core is a key gate. Flash it, enter **FREE** or your premium key, and it installs/opens the **Astral Hub app** automatically — no internet needed, the app is bundled inside the zip. The app shows every root tweak: FREE unlocks them with premium tweaks locked, a premium key unlocks everything.
 
-| Installed in | Mode | What the Performance tab shows |
-|---|---|---|
-| AxManager + ShizukuNext | **Non-root** | Only the tweaks that work without root |
-| KernelSU, SukiSU, KernelSU Next, APatch, Magisk | **Root** | Root tweaks, device spoofing **and** all non-root tweaks |
+**Non-root flash (AxManager + ShizukuNext):** use the separate **Astral Hub Core (Non-Root)** build instead — same WebUI and tweak engine, opens straight into its own tabs (no app, no redirect), with root-only tweaks locked.
 
 ---
 
@@ -95,14 +92,15 @@ Powered by the Astral Hub Spoof Engine, with built-in device profiles and a cust
 
 ### Root (KernelSU / SukiSU / KernelSU Next / APatch / Magisk)
 1. Download `V<version>_Astral_Hub_Core_CurtyyyOfficialOnTikTok.zip`
-2. Flash it in your root manager's module page
-3. Reboot
-4. Open the module's WebUI
+2. Flash it in your root manager's module page, then reboot
+3. Open the module's WebUI, enter **FREE** or your premium key
+4. It installs the Astral Hub app by itself (bundled in the zip — no internet needed) and opens it automatically
 
 ### Non-root (AxManager + ShizukuNext)
-1. Make sure ShizukuNext is running and AxManager has permission
-2. Install the zip in AxManager's plugin page
-3. Open the WebUI
+1. Download `V<version>_Astral_Hub_Core_NonRoot_CurtyyyOfficialOnTikTok.zip` instead
+2. Make sure ShizukuNext is running and AxManager has permission
+3. Install the zip in AxManager's plugin page
+4. Open the WebUI — your tweaks are right there, no key gate, no separate app
 
 > **Tip:** Scan, toggle what you want, then tap **Apply**. Tap **Reset** to restore everything to Android's defaults.
 
@@ -138,6 +136,12 @@ Open the WebUI once more. The module re-installs its own scripts. If it persists
 **Why do I only see some tweaks?**
 In non-root mode, root-only tweaks are hidden. Flash in a root manager to see all of them.
 
+**I flashed the module and it only shows a key screen — where are my tweaks?**
+That's expected on the root build: Astral Hub Core is now a key gate. Enter FREE or your key and it installs/opens the Astral Hub app, where the tweaks live. If you want the tweaks directly in the module's own WebUI with no app at all, flash the separate Non-Root build instead.
+
+**The app says "Module required" and won't unlock.**
+The app only works once its module is flashed (root or the Non-Root build) — it checks for this on purpose and won't function without it, even with root or Shizuku granted.
+
 **My screen resized when I opened a game.**
 The Screen resize method was used. Set the game's Downscale Method to **Game only** (Android 13+). Check the Activity Log to see which method ran and why.
 
@@ -160,14 +164,14 @@ Send `/data/adb/curtyyy_tweaks/curtyyy.log` and the output of `getprop sys.boot.
 
 ---
 
-## 📱 Astral Hub app (no module needed)
+## 📱 Astral Hub app
 
-The same Astral Hub Core as an APK: the same tweaks, theme and fonts, plus the live FPS overlay in one app.
+Where your root tweaks actually run now: the same crimson WebUI, theme and fonts, plus the live FPS overlay in one app.
 
-- Works with **Root** (KernelSU, SukiSU, APatch, Magisk) or **Shizuku / ShizukuNext** (no root).
-- Open the app, allow root or Shizuku in the Setup screen, and the WebUI opens.
-- Free and Premium keys work exactly as in the module.
-- With Shizuku, start Shizuku first after every reboot, then open Astral Hub.
+- **Requires the module to be flashed first.** The app checks for it and won't unlock without it — it isn't a standalone install anymore.
+- Flash the root module and enter your key there: the app installs and opens by itself, no internet needed.
+- Already have the app some other way? Open it, grant Root or Shizuku in the Setup screen — it'll still ask you to flash the module before it unlocks.
+- Free and Premium keys work exactly as in the module. With Shizuku, start Shizuku first after every reboot, then open Astral Hub.
 
 ## 💎 PRICING
 
@@ -198,7 +202,8 @@ The same links are inside the WebUI (Performance, Device Info and Tools tabs →
 
 ## 📝 Changelog
 
-- **v7.0 (latest patch)**: one-key-one-device online activation, encrypted premium code, key blocking, real-time FPS meter fix with auto start/stop, new Astral look and fonts, SUPPORT ME links
+- **v7.0 (this release)**: the module is now a key gate for the **Astral Hub app** — enter FREE or your key and it installs itself (bundled in the zip, no internet needed) and opens straight into it; new Gyro / Sensor Priority Boost per-game tweak; fixed a resolution-downscale slider position that silently did nothing; fixed root detection getting stuck on the manager you first flashed with instead of your current access; new separate **Astral Hub Core (Non-Root)** build (v1.0) for AxManager + ShizukuNext, same WebUI and tweaks, no app, no key gate
+- **v7.0 (patch)**: one-key-one-device online activation, encrypted premium code, key blocking, real-time FPS meter fix with auto start/stop, new Astral look and fonts, SUPPORT ME links
 - **v7.0**: Game Control Panel, Global Gaming Settings, free / premium split, exact-minute keys with auto-logout, 1 / 3 / 5 day and custom keys
 
 - **v6.0**: Premium access gate, Automation Rules, Smart Auto-Tuner, Cloud Sync, floating overlay app, separate Root / Non-Root tabs, premium themes and presets
@@ -214,12 +219,27 @@ The same links are inside the WebUI (Performance, Device Info and Tools tabs →
 
 Copy the text of the version you are publishing.
 
-<details><summary><b>v7.0</b>: Game Control Panel</summary>
+<details><summary><b>v7.0</b>: Key Gate → Astral Hub App</summary>
 
 ```
-## 🌌 Astral Hub Core v7.0: Game Control Panel
+## 🌌 Astral Hub Core v7.0: Key Gate → Astral Hub App
 
-### 🎮 New: Game Control Panel
+### 🔑 New: the module is now a key gate
+• Flash the module, enter FREE or your premium key, and it opens straight into the Astral Hub app
+• The app is bundled inside the module zip itself — it installs/updates automatically the moment you flash, no internet connection needed
+• FREE unlocks every root tweak with premium tweaks locked; a premium key unlocks everything
+• Prefer the tweaks in the module's own WebUI, no app at all? Flash the separate Astral Hub Core (Non-Root) build instead (AxManager + ShizukuNext, v1.0)
+
+### 🧭 New: Gyro / Sensor Priority Boost
+• Per-game toggle (Game Profiles → Root Tools) that raises the sensor service's scheduling priority while that game is open, cutting software-side delay for gyro and accelerometer input
+• Restores automatically the moment the game closes
+• Read-only "Check gyro / sensor info" button to see what your phone's sensors currently report
+
+### 🩹 Fixed
+• Resolution downscaling: one slider position used to silently do nothing — every step now snaps correctly
+• Root detection: the app/WebUI could get stuck showing the manager you first flashed with (e.g. AxManager) even after granting real root (e.g. via KernelSU). It now reflects your current, live root access instead
+
+### 🎮 Carried over: Game Control Panel
 Games → tap a game → Open Control Panel.
 • Game Mode: Eco / Balance / Rise with live CPU and GPU gauges
 • Charging: battery status, charger bypass, release at a chosen battery %
@@ -255,7 +275,7 @@ Games → tap a game → Open Control Panel.
 • Premium is hidden completely for FREE users; keys expire to the exact minute with a live countdown
 
 ### 📌 Notes
-• Supports KernelSU, SukiSU, KernelSU Next, APatch, Magisk, and AxManager + ShizukuNext
+• This build (key gate + Astral Hub app) is for KernelSU, SukiSU, KernelSU Next, APatch and Magisk. On AxManager + ShizukuNext (non-root), flash the separate Astral Hub Core (Non-Root) build instead
 • Root-only items are marked and show "Not supported on this device" when a node is missing
 • Audio profiles need the phone's own audio-effect libraries and are not available
 
